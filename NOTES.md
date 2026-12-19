@@ -29,6 +29,17 @@ Can I explain these? (Phase 1 "done when")
 
 ## Phase 2: Explore a ready-made SAE
 
+jbloom SAE (gpt2-small-res-jb, 24,576 features)
+
+- Baseline on the Kohli sentence: mean L0 ~57, explained variance 0.83.
+  First token has L0 11 (little context yet); later tokens 39-94.
+- Feature 8070 (top on " Mumbai") = "Mumbai and Shanghai", not "Indian cities".
+- Feature 6871: #2 on " Mumbai" AND top-5 on an India cricket sentence -> candidate
+  general India feature, check in Phase 7 (Q2).
+- Clean feature: [id + one line]. Confusing feature: [id + one line].
+- Repeating features across 10 prompts: 15885 (both code prompts), 6069 (both prompts
+  starting "The ..." -> sentence-start "The"?), 13031 (Python def AND biryani/samosas?! unclear)
+
 ## Phase 3: Train your own SAE
 
 ## Phase 4: Measure your SAE
