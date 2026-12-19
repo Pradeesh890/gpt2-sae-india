@@ -1,0 +1,6 @@
+# TransformerLens 4 removed HookedTransformer, so pin 3.x with a SAELens version that supports it.
+sae-lens==6.56.8
+transformer-lens==3.9.0
+datasets
+google-genai
+gradio

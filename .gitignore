@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large local outputs (SAE checkpoints, activation caches)
+output/
+wandb/
+*.safetensors
+*.pt
+
+# Secrets
+.env
