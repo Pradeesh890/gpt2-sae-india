@@ -1,0 +1,90 @@
+{
+  "677": {
+    "label": "Toronto-related names",
+    "description": "The snippets mention names or places related to Toronto.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 677,
+    "density": 0.0006924212793819606,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "3681": {
+    "label": "Strengthening",
+    "description": "Contexts involve strengthening or progressive ideas.",
+    "type": "topic",
+    "confidence": 4,
+    "feature": 3681,
+    "density": 0.0014872046886011958,
+    "detection_acc": 0.8,
+    "hits": 4,
+    "false_alarms": 1
+  },
+  "4626": {
+    "label": "Rupert",
+    "description": "References to the name Rupert Murdoch.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 4626,
+    "density": 0.0006156496237963438,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "5993": {
+    "label": "name or place",
+    "description": "Names of individuals",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 5993,
+    "density": 0.0009950787061825395,
+    "detection_acc": 0.7,
+    "hits": 3,
+    "false_alarms": 1
+  },
+  "6292": {
+    "label": "Names of people",
+    "description": "These tokens represent names of individuals.",
+    "type": "name",
+    "confidence": 5,
+    "feature": 6292,
+    "density": 0.01586122065782547,
+    "detection_acc": 0.5,
+    "hits": 0,
+    "false_alarms": 0
+  },
+  "7064": {
+    "label": "place",
+    "description": "References to the country India",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 7064,
+    "density": 0.0008193897665478289,
+    "detection_acc": 1.0,
+    "hits": 5,
+    "false_alarms": 0
+  },
+  "7928": {
+    "label": "URL or code snippet",
+    "description": "The tokens represent URLs or code snippets in the context.",
+    "type": "code",
+    "confidence": 4,
+    "feature": 7928,
+    "density": 0.0043750000186264515,
+    "detection_acc": 0.6,
+    "hits": 1,
+    "false_alarms": 0
+  },
+  "11710": {
+    "label": "place",
+    "description": "Yemen is a country mentioned in contexts of conflict and humanitarian issues.",
+    "type": "place",
+    "confidence": 5,
+    "feature": 11710,
+    "density": 0.0006461614393629134,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  }
+}

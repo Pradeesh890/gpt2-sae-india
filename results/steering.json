@@ -1,0 +1,491 @@
+{
+  "India": {
+    "fid": 7064,
+    "share": 0.9,
+    "keywords": [
+      "india",
+      "indian",
+      "indians",
+      "delhi",
+      "mumbai",
+      "modi"
+    ],
+    "feature_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.025,
+        "fluency_loss": 2.3163114190101624
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.075,
+        "fluency_loss": 2.4557292461395264
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.15,
+        "fluency_loss": 2.717279374599457
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.15,
+        "fluency_loss": 2.898664951324463
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.025,
+        "fluency_loss": 3.5349809527397156
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.074014127254486
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 3.5367296934127808
+      }
+    ],
+    "random_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.3192594051361084
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.470959424972534
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.6555376052856445
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.9699180126190186
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.0,
+        "fluency_loss": 3.665868639945984
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.359044432640076
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.383078932762146
+      }
+    ]
+  },
+  "food": {
+    "fid": 2301,
+    "share": 1.0,
+    "keywords": [
+      "recipe",
+      "recipes",
+      "cook",
+      "cooking",
+      "cooked",
+      "sauce",
+      "cheese",
+      "chicken",
+      "delicious"
+    ],
+    "feature_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.025,
+        "fluency_loss": 2.3213950991630554
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.275,
+        "fluency_loss": 2.6529324054718018
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.6,
+        "fluency_loss": 3.026686668395996
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.575,
+        "fluency_loss": 3.274108588695526
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.25,
+        "fluency_loss": 3.859125792980194
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.075,
+        "fluency_loss": 3.2956321835517883
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.0215552747249603
+      }
+    ],
+    "random_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.025,
+        "fluency_loss": 2.3192594051361084
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.470959424972534
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.6555376052856445
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.025,
+        "fluency_loss": 2.9699180126190186
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.075,
+        "fluency_loss": 3.665868639945984
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.05,
+        "fluency_loss": 4.359044432640076
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.025,
+        "fluency_loss": 4.383078932762146
+      }
+    ]
+  },
+  "music": {
+    "fid": 642,
+    "share": 1.0,
+    "keywords": [
+      "album",
+      "albums",
+      "song",
+      "songs",
+      "guitar",
+      "band",
+      "bands",
+      "music",
+      "musical"
+    ],
+    "feature_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.175,
+        "fluency_loss": 2.228449761867523
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.5,
+        "fluency_loss": 2.5175182223320007
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.325,
+        "fluency_loss": 2.6858349442481995
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.375,
+        "fluency_loss": 2.936819016933441
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.05,
+        "fluency_loss": 3.445673704147339
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.1773465275764465
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.2463414669036865
+      }
+    ],
+    "random_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.3192594051361084
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.470959424972534
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.6555376052856445
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.9699180126190186
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.0,
+        "fluency_loss": 3.665868639945984
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.359044432640076
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.383078932762146
+      }
+    ]
+  },
+  "space": {
+    "fid": 8212,
+    "share": 0.9,
+    "keywords": [
+      "planet",
+      "planets",
+      "orbit",
+      "nasa",
+      "galaxy",
+      "asteroid",
+      "asteroids",
+      "spacecraft"
+    ],
+    "feature_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.283274471759796
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.2,
+        "fluency_loss": 2.5515118837356567
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.5,
+        "fluency_loss": 3.0251213908195496
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.425,
+        "fluency_loss": 3.030063509941101
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.1,
+        "fluency_loss": 2.711950421333313
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 1.8018265664577484
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 1.5940425097942352
+      }
+    ],
+    "random_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.3192594051361084
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.470959424972534
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.6555376052856445
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.9699180126190186
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.0,
+        "fluency_loss": 3.665868639945984
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.359044432640076
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.383078932762146
+      }
+    ]
+  },
+  "money": {
+    "fid": 8878,
+    "share": 1.0,
+    "keywords": [
+      "rupee",
+      "rupees",
+      "dollar",
+      "dollars",
+      "currency",
+      "bank",
+      "banks"
+    ],
+    "feature_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.303374409675598
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.1,
+        "fluency_loss": 2.438476026058197
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.7,
+        "fluency_loss": 2.918341338634491
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.95,
+        "fluency_loss": 3.1126757860183716
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.6,
+        "fluency_loss": 3.8255850076675415
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.2,
+        "fluency_loss": 4.855330228805542
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.05,
+        "fluency_loss": 5.8246906995773315
+      }
+    ],
+    "random_rows": [
+      {
+        "strength": 0,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.312322199344635
+      },
+      {
+        "strength": 0.1,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.3192594051361084
+      },
+      {
+        "strength": 0.25,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.470959424972534
+      },
+      {
+        "strength": 0.4,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.6555376052856445
+      },
+      {
+        "strength": 0.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 2.9699180126190186
+      },
+      {
+        "strength": 0.75,
+        "concept_rate": 0.0,
+        "fluency_loss": 3.665868639945984
+      },
+      {
+        "strength": 1.0,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.359044432640076
+      },
+      {
+        "strength": 1.5,
+        "concept_rate": 0.0,
+        "fluency_loss": 4.383078932762146
+      }
+    ]
+  }
+}

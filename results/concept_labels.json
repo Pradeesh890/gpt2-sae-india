@@ -1,0 +1,145 @@
+{
+  "642": {
+    "label": "Music context",
+    "description": "The token [[music]] is followed by music-related terms and contexts.",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 642,
+    "density": 0.0007874015718698502,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "2301": {
+    "label": "recipe context",
+    "description": "The bracketed tokens refer to recipes or recipe-related content.",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 2301,
+    "density": 0.0003351377963554114,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "2481": {
+    "label": "Galaxy devices",
+    "description": "Contexts refer to Samsung's Galaxy series products.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 2481,
+    "density": 0.0001560039381729439,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "2746": {
+    "label": "cooking actions",
+    "description": "The tokens refer to actions of cooking.",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 2746,
+    "density": 0.00034448818769305944,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "5912": {
+    "label": "currency",
+    "description": "Refers to monetary units.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 5912,
+    "density": 0.00028543308144435287,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "6917": {
+    "label": "chicken products",
+    "description": "The snippets refer to different parts of chicken products.",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 6917,
+    "density": 0.0001820866164052859,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "7064": {
+    "label": "place",
+    "description": "References to the country India",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 7064,
+    "density": 0.0008193897665478289,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "8212": {
+    "label": "planet",
+    "description": "Refers to celestial bodies in space.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 8212,
+    "density": 0.00018011810607276857,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  },
+  "8878": {
+    "label": "currency context",
+    "description": "The dollar appears in contexts related to financial markets and economic policies.",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 8878,
+    "density": 0.00043799213017337024,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "8935": {
+    "label": "orbit feature",
+    "description": "refers to orbital paths of celestial bodies",
+    "type": "topic",
+    "confidence": 5,
+    "feature": 8935,
+    "density": 0.00028690946055576205,
+    "detection_acc": 1.0,
+    "hits": 5,
+    "false_alarms": 0
+  },
+  "10433": {
+    "label": "bank",
+    "description": "References to bank-related activities and documents.",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 10433,
+    "density": 0.0004055118188261986,
+    "detection_acc": 1.0,
+    "hits": 5,
+    "false_alarms": 0
+  },
+  "11082": {
+    "label": "album",
+    "description": "Refers to music albums",
+    "type": "name or place",
+    "confidence": 5,
+    "feature": 11082,
+    "density": 0.00017568898329045624,
+    "detection_acc": 0.9,
+    "hits": 4,
+    "false_alarms": 0
+  },
+  "12102": {
+    "label": "guitar feature",
+    "description": "Contexts involve guitar playing or related activities.",
+    "type": "name or place",
+    "confidence": 4,
+    "feature": 12102,
+    "density": 0.0009222441003657877,
+    "detection_acc": 0.8,
+    "hits": 3,
+    "false_alarms": 0
+  }
+}

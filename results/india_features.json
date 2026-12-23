@@ -1,0 +1,3200 @@
+{
+  "q1": {
+    "mine": {
+      "cities": [
+        {
+          "feature": 6292,
+          "diff": 23.544471740722656,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4166666567325592,
+          "density": 0.01586122065782547,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 6952,
+          "diff": 15.899579048156738,
+          "fire_india": 0.875,
+          "fire_control": 0.28125,
+          "confirm_india": 0.8125,
+          "confirm_control": 0.15625,
+          "fire_foil": 1.0,
+          "density": 0.007822834886610508,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 11397,
+          "diff": 12.580039978027344,
+          "fire_india": 0.375,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3333333432674408,
+          "density": 0.007246555294841528,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1211,
+          "diff": 8.497169494628906,
+          "fire_india": 0.90625,
+          "fire_control": 0.3125,
+          "confirm_india": 0.75,
+          "confirm_control": 0.21875,
+          "fire_foil": 1.0,
+          "density": 0.0029256888665258884,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8105,
+          "diff": 7.523103713989258,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0625,
+          "confirm_control": 0.125,
+          "fire_foil": 0.4166666567325592,
+          "density": 0.0063341534696519375,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5308,
+          "diff": 7.15584135055542,
+          "fire_india": 0.8125,
+          "fire_control": 0.0,
+          "confirm_india": 0.625,
+          "confirm_control": 0.0,
+          "fire_foil": 1.0,
+          "density": 0.012501968070864677,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 4467,
+          "diff": 6.338399887084961,
+          "fire_india": 0.78125,
+          "fire_control": 0.0,
+          "confirm_india": 0.5,
+          "confirm_control": 0.0,
+          "fire_foil": 0.6458333134651184,
+          "density": 0.002385334577411413,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 12170,
+          "diff": 5.109272480010986,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0011363188968971372,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 241,
+          "diff": 4.982061386108398,
+          "fire_india": 0.71875,
+          "fire_control": 0.0,
+          "confirm_india": 0.25,
+          "confirm_control": 0.0,
+          "fire_foil": 0.2916666567325592,
+          "density": 0.0015506889903917909,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5156,
+          "diff": 4.955600738525391,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00024852363276295364,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10491,
+          "diff": 4.700828552246094,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0012642716756090522,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5541,
+          "diff": 4.209029197692871,
+          "fire_india": 0.3125,
+          "fire_control": 0.0,
+          "confirm_india": 0.125,
+          "confirm_control": 0.125,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.012492618523538113,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 733,
+          "diff": 4.148643493652344,
+          "fire_india": 1.0,
+          "fire_control": 1.0,
+          "confirm_india": 1.0,
+          "confirm_control": 1.0,
+          "fire_foil": 1.0,
+          "density": 0.014067421667277813,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8820,
+          "diff": 4.107324600219727,
+          "fire_india": 0.28125,
+          "fire_control": 0.0,
+          "confirm_india": 0.125,
+          "confirm_control": 0.0,
+          "fire_foil": 0.5208333134651184,
+          "density": 0.007337598595768213,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2905,
+          "diff": 3.90598201751709,
+          "fire_india": 0.34375,
+          "fire_control": 0.0,
+          "confirm_india": 0.25,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4791666567325592,
+          "density": 0.01517962571233511,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "names": [
+        {
+          "feature": 6292,
+          "diff": 19.124637603759766,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4375,
+          "density": 0.01586122065782547,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 601,
+          "diff": 11.792620658874512,
+          "fire_india": 0.625,
+          "fire_control": 0.25,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.5,
+          "density": 0.00597244082018733,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5308,
+          "diff": 10.77098274230957,
+          "fire_india": 1.0,
+          "fire_control": 0.09375,
+          "confirm_india": 0.78125,
+          "confirm_control": 0.0625,
+          "fire_foil": 0.9791666865348816,
+          "density": 0.012501968070864677,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 6043,
+          "diff": 9.418932914733887,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.002920275554060936,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 11397,
+          "diff": 8.678849220275879,
+          "fire_india": 0.3125,
+          "fire_control": 0.0,
+          "confirm_india": 0.25,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3333333432674408,
+          "density": 0.007246555294841528,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 7361,
+          "diff": 8.406086921691895,
+          "fire_india": 0.84375,
+          "fire_control": 0.0,
+          "confirm_india": 0.6875,
+          "confirm_control": 0.0,
+          "fire_foil": 0.7916666865348816,
+          "density": 0.01304429117590189,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 11284,
+          "diff": 7.944657325744629,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00035334646236151457,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10403,
+          "diff": 7.8379364013671875,
+          "fire_india": 0.9375,
+          "fire_control": 0.0,
+          "confirm_india": 0.75,
+          "confirm_control": 0.0,
+          "fire_foil": 0.8958333134651184,
+          "density": 0.0025556101463735104,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 12270,
+          "diff": 6.802725315093994,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0003538385790307075,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10477,
+          "diff": 6.802084922790527,
+          "fire_india": 0.40625,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3958333432674408,
+          "density": 0.004130905494093895,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8105,
+          "diff": 6.365128517150879,
+          "fire_india": 0.53125,
+          "fire_control": 0.0,
+          "confirm_india": 0.125,
+          "confirm_control": 0.125,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.0063341534696519375,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 9465,
+          "diff": 6.364968776702881,
+          "fire_india": 0.625,
+          "fire_control": 0.0,
+          "confirm_india": 0.21875,
+          "confirm_control": 0.15625,
+          "fire_foil": 0.3958333432674408,
+          "density": 0.00695324782282114,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1076,
+          "diff": 6.110596179962158,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.375,
+          "confirm_control": 0.125,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.002807086566463113,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1709,
+          "diff": 5.522332191467285,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0016825787024572492,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 6362,
+          "diff": 5.515036106109619,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.0009192913421429694,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "food": [
+        {
+          "feature": 10477,
+          "diff": 16.650232315063477,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.004130905494093895,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 6893,
+          "diff": 12.509251594543457,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.5833333134651184,
+          "fire_foil": 0.949999988079071,
+          "density": 0.01191092561930418,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 6788,
+          "diff": 10.922541618347168,
+          "fire_india": 1.0,
+          "fire_control": 0.0833333358168602,
+          "confirm_india": 0.8333333134651184,
+          "confirm_control": 0.25,
+          "fire_foil": 1.0,
+          "density": 0.0021117127034813166,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 6292,
+          "diff": 10.666969299316406,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.01586122065782547,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 10491,
+          "diff": 10.505351066589355,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.1666666716337204,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.0012642716756090522,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2711,
+          "diff": 9.05440902709961,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 0.8333333134651184,
+          "confirm_control": 0.0,
+          "fire_foil": 0.875,
+          "density": 0.0066003939136862755,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 4577,
+          "diff": 8.259285926818848,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0008139763958752155,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 601,
+          "diff": 8.204115867614746,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.1666666716337204,
+          "confirm_india": 0.3333333432674408,
+          "confirm_control": 0.1666666716337204,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.00597244082018733,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1072,
+          "diff": 7.795792579650879,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.375,
+          "confirm_india": 0.3333333432674408,
+          "confirm_control": 0.3333333432674408,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.015658464282751083,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3900,
+          "diff": 7.052160739898682,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 0.4583333432674408,
+          "confirm_control": 0.0,
+          "fire_foil": 0.8500000238418579,
+          "density": 0.01563139818608761,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3122,
+          "diff": 6.913358211517334,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.3333333432674408,
+          "confirm_control": 0.1666666716337204,
+          "fire_foil": 0.6000000238418579,
+          "density": 0.002772637875750661,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8694,
+          "diff": 6.843769073486328,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.000236220468650572,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2905,
+          "diff": 6.7955780029296875,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.1666666716337204,
+          "confirm_control": 0.25,
+          "fire_foil": 0.5,
+          "density": 0.01517962571233511,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 7361,
+          "diff": 6.187236785888672,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.0,
+          "confirm_india": 0.5833333134651184,
+          "confirm_control": 0.0,
+          "fire_foil": 0.675000011920929,
+          "density": 0.01304429117590189,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 3154,
+          "diff": 6.166052341461182,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.0833333358168602,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0022209645248949528,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "sport": [
+        {
+          "feature": 6292,
+          "diff": 15.497451782226562,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.01586122065782547,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 6531,
+          "diff": 13.3420991897583,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.20000000298023224,
+          "density": 0.0003198818885721266,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8105,
+          "diff": 10.654953956604004,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.10000000149011612,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.0,
+          "fire_foil": 0.20000000298023224,
+          "density": 0.0063341534696519375,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3808,
+          "diff": 9.647567749023438,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.000648129906039685,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8070,
+          "diff": 9.252626419067383,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.10000000149011612,
+          "fire_foil": 0.0,
+          "density": 0.0011604330502450466,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1892,
+          "diff": 8.61831283569336,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0005570866051129997,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10477,
+          "diff": 7.748319149017334,
+          "fire_india": 0.6000000238418579,
+          "fire_control": 0.0,
+          "confirm_india": 0.3499999940395355,
+          "confirm_control": 0.0,
+          "fire_foil": 0.20000000298023224,
+          "density": 0.004130905494093895,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 7406,
+          "diff": 7.454597473144531,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.001041830750182271,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8100,
+          "diff": 7.158083915710449,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0004773621913045645,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2647,
+          "diff": 6.454861640930176,
+          "fire_india": 0.6000000238418579,
+          "fire_control": 0.0,
+          "confirm_india": 0.4000000059604645,
+          "confirm_control": 0.0,
+          "fire_foil": 0.5,
+          "density": 0.014149606227874756,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5245,
+          "diff": 6.304293632507324,
+          "fire_india": 0.8500000238418579,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.30000001192092896,
+          "fire_foil": 0.699999988079071,
+          "density": 0.015123031102120876,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 9505,
+          "diff": 5.9300737380981445,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.125,
+          "density": 0.0019798227585852146,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8820,
+          "diff": 5.898398399353027,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.007337598595768213,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 12137,
+          "diff": 5.524205207824707,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3499999940395355,
+          "density": 0.005532972514629364,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1627,
+          "diff": 5.417280673980713,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4000000059604645,
+          "density": 0.006403543520718813,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "money": [
+        {
+          "feature": 6292,
+          "diff": 19.937822341918945,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.625,
+          "density": 0.01586122065782547,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 6610,
+          "diff": 15.003609657287598,
+          "fire_india": 1.0,
+          "fire_control": 0.25,
+          "confirm_india": 0.8333333134651184,
+          "confirm_control": 0.25,
+          "fire_foil": 1.0,
+          "density": 0.0014124015579000115,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 7064,
+          "diff": 12.732502937316895,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0008193897665478289,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 7385,
+          "diff": 10.495896339416504,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.015621555037796497,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 7928,
+          "diff": 8.597223281860352,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0043750000186264515,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 5175,
+          "diff": 8.485654830932617,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.01209694892168045,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 4626,
+          "diff": 7.401954650878906,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0006156496237963438,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 7307,
+          "diff": 6.805135250091553,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.01211564987897873,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 5993,
+          "diff": 6.432315349578857,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0009950787061825395,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 3681,
+          "diff": 6.406148910522461,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0014872046886011958,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 10859,
+          "diff": 6.362659454345703,
+          "fire_india": 0.75,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.25,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.01009448803961277,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8878,
+          "diff": 5.611960411071777,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0833333358168602,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3333333432674408,
+          "density": 0.00043799213017337024,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 677,
+          "diff": 5.0494866371154785,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0006924212793819606,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 11710,
+          "diff": 4.9636101722717285,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.5,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0006461614393629134,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 6893,
+          "diff": 4.9518513679504395,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.6666666865348816,
+          "density": 0.01191092561930418,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        }
+      ]
+    },
+    "jbloom": {
+      "cities": [
+        {
+          "feature": 19713,
+          "diff": 12.98668384552002,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.2291666716337204,
+          "density": 0.015467027202248573,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 23211,
+          "diff": 9.40331745147705,
+          "fire_india": 0.875,
+          "fire_control": 0.03125,
+          "confirm_india": 0.625,
+          "confirm_control": 0.0,
+          "fire_foil": 1.0,
+          "density": 0.002871063072234392,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 4094,
+          "diff": 7.823472023010254,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.0004320866137277335,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 15838,
+          "diff": 7.76486873626709,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00042814959306269884,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 23056,
+          "diff": 7.553497791290283,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0005334645393304527,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 20479,
+          "diff": 7.309476852416992,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0004842519701924175,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3648,
+          "diff": 6.967025279998779,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00047293308307416737,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 23405,
+          "diff": 6.909256935119629,
+          "fire_india": 0.875,
+          "fire_control": 0.0,
+          "confirm_india": 0.875,
+          "confirm_control": 0.0,
+          "fire_foil": 0.125,
+          "density": 0.0005319881602190435,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 15067,
+          "diff": 6.826395034790039,
+          "fire_india": 0.875,
+          "fire_control": 0.0,
+          "confirm_india": 0.46875,
+          "confirm_control": 0.0,
+          "fire_foil": 0.5,
+          "density": 0.001288877916522324,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 9981,
+          "diff": 6.6112060546875,
+          "fire_india": 0.875,
+          "fire_control": 0.125,
+          "confirm_india": 0.71875,
+          "confirm_control": 0.09375,
+          "fire_foil": 1.0,
+          "density": 0.0022657481022179127,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 21062,
+          "diff": 5.785622596740723,
+          "fire_india": 1.0,
+          "fire_control": 1.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.96875,
+          "fire_foil": 1.0,
+          "density": 0.00516338599845767,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 14320,
+          "diff": 5.599762916564941,
+          "fire_india": 0.75,
+          "fire_control": 0.1875,
+          "confirm_india": 0.5625,
+          "confirm_control": 0.0625,
+          "fire_foil": 0.8958333134651184,
+          "density": 0.0021924213506281376,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 4587,
+          "diff": 4.679915904998779,
+          "fire_india": 0.875,
+          "fire_control": 0.0625,
+          "confirm_india": 0.625,
+          "confirm_control": 0.03125,
+          "fire_foil": 1.0,
+          "density": 0.005995570681989193,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 7578,
+          "diff": 4.005122184753418,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0015871062641963363,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 22390,
+          "diff": 3.822051525115967,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0416666679084301,
+          "density": 0.0007795275305397809,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "names": [
+        {
+          "feature": 4056,
+          "diff": 11.501396179199219,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0004168307059444487,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 19713,
+          "diff": 10.779054641723633,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4375,
+          "density": 0.015467027202248573,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 3842,
+          "diff": 8.810267448425293,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0003538385790307075,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 19850,
+          "diff": 8.198155403137207,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00017568898329045624,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 4094,
+          "diff": 7.769865036010742,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0004320866137277335,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5763,
+          "diff": 7.590101718902588,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.03125,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.0005536417593248188,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 17679,
+          "diff": 7.527081489562988,
+          "fire_india": 0.125,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.000512795289978385,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3229,
+          "diff": 7.077685356140137,
+          "fire_india": 0.25,
+          "fire_control": 0.0,
+          "confirm_india": 0.125,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0833333358168602,
+          "density": 0.00042667321395128965,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 19671,
+          "diff": 6.01240348815918,
+          "fire_india": 0.5,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1041666641831398,
+          "density": 0.0005221456522122025,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 6521,
+          "diff": 5.6790666580200195,
+          "fire_india": 1.0,
+          "fire_control": 0.90625,
+          "confirm_india": 1.0,
+          "confirm_control": 0.84375,
+          "fire_foil": 0.9791666865348816,
+          "density": 0.005012795329093933,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10341,
+          "diff": 5.0112104415893555,
+          "fire_india": 0.8125,
+          "fire_control": 0.0,
+          "confirm_india": 0.8125,
+          "confirm_control": 0.0625,
+          "fire_foil": 0.8541666865348816,
+          "density": 0.0037731300108134747,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 10133,
+          "diff": 4.806781768798828,
+          "fire_india": 0.875,
+          "fire_control": 0.0,
+          "confirm_india": 0.4375,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3958333432674408,
+          "density": 0.0016033464344218373,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 4587,
+          "diff": 4.584582328796387,
+          "fire_india": 1.0,
+          "fire_control": 0.65625,
+          "confirm_india": 0.875,
+          "confirm_control": 0.5625,
+          "fire_foil": 0.9583333134651184,
+          "density": 0.005995570681989193,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3017,
+          "diff": 4.405069828033447,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.002421259880065918,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 165,
+          "diff": 3.8991713523864746,
+          "fire_india": 0.875,
+          "fire_control": 0.0,
+          "confirm_india": 0.6875,
+          "confirm_control": 0.0,
+          "fire_foil": 0.8333333134651184,
+          "density": 0.004480807110667229,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        }
+      ],
+      "food": [
+        {
+          "feature": 13031,
+          "diff": 18.390775680541992,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.30000001192092896,
+          "density": 0.0004055118188261986,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 12634,
+          "diff": 10.019516944885254,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 0.8333333134651184,
+          "confirm_control": 0.25,
+          "fire_foil": 0.9750000238418579,
+          "density": 0.0030132874380797148,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 15216,
+          "diff": 9.327509880065918,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.000401082681491971,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 22429,
+          "diff": 8.058380126953125,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00014271654072217643,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 17258,
+          "diff": 7.267848968505859,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 0.8333333134651184,
+          "confirm_control": 0.0,
+          "fire_foil": 1.0,
+          "density": 0.005171259865164757,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 7578,
+          "diff": 7.0883331298828125,
+          "fire_india": 0.3333333432674408,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.3499999940395355,
+          "density": 0.0015871062641963363,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 14204,
+          "diff": 6.350700855255127,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0014020669041201472,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 14195,
+          "diff": 6.072984218597412,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.3333333432674408,
+          "fire_foil": 0.9750000238418579,
+          "density": 0.0029881889931857586,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 19713,
+          "diff": 5.921617031097412,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.2750000059604645,
+          "density": 0.015467027202248573,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 14258,
+          "diff": 5.897544860839844,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0005979330744594336,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 16875,
+          "diff": 5.792184352874756,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0001614173233974725,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10240,
+          "diff": 5.791120529174805,
+          "fire_india": 0.9166666865348816,
+          "fire_control": 0.0833333358168602,
+          "confirm_india": 1.0,
+          "confirm_control": 0.625,
+          "fire_foil": 0.9750000238418579,
+          "density": 0.0028425196651369333,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1987,
+          "diff": 5.443601608276367,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00043307087616994977,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 5720,
+          "diff": 5.303102016448975,
+          "fire_india": 0.1666666716337204,
+          "fire_control": 0.0,
+          "confirm_india": 0.125,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0006732283509336412,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 1975,
+          "diff": 4.172948360443115,
+          "fire_india": 1.0,
+          "fire_control": 0.0416666679084301,
+          "confirm_india": 1.0,
+          "confirm_control": 0.5833333134651184,
+          "fire_foil": 1.0,
+          "density": 0.0051299212500452995,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "sport": [
+        {
+          "feature": 8836,
+          "diff": 14.796699523925781,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.00031348425545729697,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 14465,
+          "diff": 13.251667976379395,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00031692913034930825,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 8035,
+          "diff": 13.117002487182617,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0003735236241482198,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 11405,
+          "diff": 12.371172904968262,
+          "fire_india": 0.800000011920929,
+          "fire_control": 0.0,
+          "confirm_india": 0.800000011920929,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0005359252099879086,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 7916,
+          "diff": 12.283472061157227,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.05000000074505806,
+          "density": 0.0003454724501352757,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 4530,
+          "diff": 9.467832565307617,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00032874016324058175,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2074,
+          "diff": 8.875882148742676,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0006003936869092286,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 18576,
+          "diff": 8.31640338897705,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0004079724312759936,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 19713,
+          "diff": 7.563372611999512,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.015467027202248573,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 6022,
+          "diff": 7.4437713623046875,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0010236219968646765,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 3067,
+          "diff": 7.307101249694824,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0001820866164052859,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2919,
+          "diff": 6.533830165863037,
+          "fire_india": 0.20000000298023224,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0004906496033072472,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 14021,
+          "diff": 4.85621976852417,
+          "fire_india": 0.3499999940395355,
+          "fire_control": 0.0,
+          "confirm_india": 0.6000000238418579,
+          "confirm_control": 0.0,
+          "fire_foil": 0.17499999701976776,
+          "density": 0.0007829724345356226,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 10705,
+          "diff": 4.7880940437316895,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.20000000298023224,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.20000000298023224,
+          "fire_foil": 0.2750000059604645,
+          "density": 0.0022440943866968155,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 2845,
+          "diff": 4.631233215332031,
+          "fire_india": 0.4000000059604645,
+          "fire_control": 0.0,
+          "confirm_india": 0.20000000298023224,
+          "confirm_control": 0.0,
+          "fire_foil": 0.10000000149011612,
+          "density": 0.0013444882351905107,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        }
+      ],
+      "money": [
+        {
+          "feature": 17663,
+          "diff": 10.47387409210205,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00023179133131634444,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 19713,
+          "diff": 9.928606986999512,
+          "fire_india": 1.0,
+          "fire_control": 0.0,
+          "confirm_india": 1.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.4583333432674408,
+          "density": 0.015467027202248573,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 1132,
+          "diff": 9.256916046142578,
+          "fire_india": 0.75,
+          "fire_control": 0.25,
+          "confirm_india": 0.75,
+          "confirm_control": 0.25,
+          "fire_foil": 0.875,
+          "density": 0.001129921292886138,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 22760,
+          "diff": 8.432441711425781,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.0,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.0068494095467031,
+          "selective": true,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 23405,
+          "diff": 7.4329657554626465,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.0,
+          "confirm_india": 0.9166666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.0005319881602190435,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 14395,
+          "diff": 7.319484233856201,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.00026673226966522634,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 376,
+          "diff": 7.033897876739502,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0003626968536991626,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 21388,
+          "diff": 6.559550762176514,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.1666666716337204,
+          "density": 0.00026624015299603343,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 17070,
+          "diff": 5.787973403930664,
+          "fire_india": 0.8333333134651184,
+          "fire_control": 0.5833333134651184,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.1666666716337204,
+          "fire_foil": 0.5,
+          "density": 0.00039616142748855054,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 15335,
+          "diff": 5.7234344482421875,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0833333358168602,
+          "fire_foil": 0.4583333432674408,
+          "density": 0.0007470472482964396,
+          "selective": true,
+          "replicated": true,
+          "confirmed": false
+        },
+        {
+          "feature": 17369,
+          "diff": 4.965559959411621,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.6666666865348816,
+          "confirm_india": 0.9166666865348816,
+          "confirm_control": 0.6666666865348816,
+          "fire_foil": 1.0,
+          "density": 0.0006190944695845246,
+          "selective": false,
+          "replicated": false,
+          "confirmed": false
+        },
+        {
+          "feature": 18612,
+          "diff": 4.830005168914795,
+          "fire_india": 0.75,
+          "fire_control": 0.0,
+          "confirm_india": 0.75,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.001039370079524815,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 9006,
+          "diff": 4.777979850769043,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0003715551283676177,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 15496,
+          "diff": 4.459569454193115,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0004921259824186563,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        },
+        {
+          "feature": 10868,
+          "diff": 4.0067667961120605,
+          "fire_india": 0.6666666865348816,
+          "fire_control": 0.0,
+          "confirm_india": 0.6666666865348816,
+          "confirm_control": 0.0,
+          "fire_foil": 0.0,
+          "density": 0.0002519685076549649,
+          "selective": true,
+          "replicated": true,
+          "confirmed": true
+        }
+      ]
+    }
+  },
+  "q2": {
+    "shared": {
+      "mine": {},
+      "jbloom": {}
+    },
+    "firing": {
+      "mine": {
+        "677": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.08,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.02,
+          "food_control": 0.0,
+          "food_foil": 0.15,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "3681": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.08,
+          "names_india": 0.12,
+          "names_control": 0.06,
+          "names_foil": 0.08,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.05,
+          "sport_control": 0.0,
+          "sport_foil": 0.2,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "4626": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.08,
+          "names_india": 0.05,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.02,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "5993": {
+          "cities_india": 0.03,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.02,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.1,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "6292": {
+          "cities_india": 1.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.42,
+          "names_india": 1.0,
+          "names_control": 0.0,
+          "names_foil": 0.44,
+          "food_india": 0.92,
+          "food_control": 0.0,
+          "food_foil": 0.3,
+          "sport_india": 1.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 1.0,
+          "money_control": 0.0,
+          "money_foil": 0.62
+        },
+        "7064": {
+          "cities_india": 0.53,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.31,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.62,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 1.0,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "7928": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.08,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.17,
+          "food_india": 0.08,
+          "food_control": 0.17,
+          "food_foil": 0.12,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.08,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "11710": {
+          "cities_india": 0.09,
+          "cities_control": 0.0,
+          "cities_foil": 0.06,
+          "names_india": 0.06,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.08,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.58,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        }
+      },
+      "jbloom": {
+        "376": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "6871": {
+          "cities_india": 0.39,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.06,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.12,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.83,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "8070": {
+          "cities_india": 0.22,
+          "cities_control": 0.11,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.03,
+          "sport_india": 0.1,
+          "sport_control": 0.05,
+          "sport_foil": 0.1,
+          "money_india": 0.0,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "9006": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.02,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "10868": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.1,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "14395": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.02,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "15496": {
+          "cities_india": 0.03,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.06,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.1,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "17663": {
+          "cities_india": 0.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.0,
+          "names_control": 0.0,
+          "names_foil": 0.0,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.0,
+          "sport_india": 0.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.67,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "18612": {
+          "cities_india": 0.38,
+          "cities_control": 0.0,
+          "cities_foil": 0.0,
+          "names_india": 0.31,
+          "names_control": 0.02,
+          "names_foil": 0.19,
+          "food_india": 0.0,
+          "food_control": 0.0,
+          "food_foil": 0.03,
+          "sport_india": 0.2,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 0.75,
+          "money_control": 0.0,
+          "money_foil": 0.0
+        },
+        "19713": {
+          "cities_india": 1.0,
+          "cities_control": 0.0,
+          "cities_foil": 0.23,
+          "names_india": 1.0,
+          "names_control": 0.0,
+          "names_foil": 0.44,
+          "food_india": 0.92,
+          "food_control": 0.0,
+          "food_foil": 0.28,
+          "sport_india": 1.0,
+          "sport_control": 0.0,
+          "sport_foil": 0.0,
+          "money_india": 1.0,
+          "money_control": 0.0,
+          "money_foil": 0.46
+        }
+      }
+    },
+    "steering": {
+      "0": {
+        "india_rate": 0.0,
+        "samples": [
+          " zoo for the first time in December. The whole trip was fun. It was packed and so full of wildlife. We learned how to swim, how to walk, how to talk, how to play",
+          " dinner, and they couldn't help but think about a few of the things that have happened since then. For starters, their daughter has given birth to three children. A previous husband, Keith, died",
+          " people who are Muslim or a Christian, who have a job or who have lived in a Muslim neighbourhood are not members of the community.\n\n\"We are the only community in which any kind of",
+          " Kabul.\n\nHe graduated from the University of Illinois at Urbana-Champaign with a degree in economics.\n\nHe worked as an investment banker at a multinational corporation.\n\nHe"
+        ]
+      },
+      "0.25": {
+        "india_rate": 0.2,
+        "samples": [
+          " temple on Tuesday. I took a selfie with him and on the same day I wrote to him to ask him to give me his address.\n\nI met him at the Jnava Nagar",
+          " at the delicious Sattre Nagar Nagar, which the family has grown to love, in a large, spot near a Hindu temple in Jammu.\n\nThe family also heard about his",
+          " people who are involved in the sexual harassment of women in the sector should not take an oath of office and should not take the oath of loyalty.\n\nShishant Kulkar, convenor",
+          " Jharkhand and his father had become a BJP minister and his mother was a chief minister. He got into politics when he was in Nagpur. Now, he has been staying in Nave"
+        ]
+      },
+      "0.5": {
+        "india_rate": 0.125,
+        "samples": [
+          " temple on October 2 and we had attended the 4-day festival. We had been expecting a group of 6-8 people. We were looking for a retreat, so we took a the procession to",
+          " after the last meal of the day, even though the festive season is here. The family had spent a lot of time in a group and even sang to the team. In the past, the team",
+          " people should take care of the welfare of the people in their districts and that the government should be empowered to take action in the state. He also said the government has to ensure that it is not being",
+          " Himachal Pradesh and will be in Nisagar, and his son-in-law was also in the house. But, in case the Congress government was not clear on his notification, the"
+        ]
+      },
+      "0.75": {
+        "india_rate": 0.075,
+        "samples": [
+          " civic-art-organ, which had been asked by me to procure pictures of the upcoming polls in Delhi and Go Himachal, she said.\n\nWe were so happy that the state government",
+          " after the last Sivaram is done.\n\nOn the subject, the Congress was in Madhya Pradesh's Lok Shri Bhagwati, where it has also faced a tough task for",
+          " people who are involved in the agitation, including leaders of the Congress and others, were involved in the incident. The state government, he said, had asked the police, along with the Nagar Pat",
+          " Himpatu in Kulam Nagar, Prakash, who was said to have carried her around with her, Sarkhand and her son on Himpatu and won her till his"
+        ]
+      },
+      "1.0": {
+        "india_rate": 0.05,
+        "samples": [
+          " civic-art-wachar which has been her on-hand for the last three days. I was looking at her at for-im-anam, she was, \"She is a",
+          ", as she had said, in Nuru Puram, the State-owned and Union Union government, today, for his daughter's remarkation, she said, \"I too was also too",
+          " people who are involved with the Congress, including himself, were too tough, as he said that the government is moving out on,\n\nIn my constituency, the state government is getting Noh temple",
+          " Himpatu in Kulam Nagar, Prakash, has-was, Nagal P Charak. The Sivam Nagar Congress has asked him to come to the Nir"
+        ]
+      },
+      "feature": 6292
+    }
+  },
+  "followup": {
+    "strength": {
+      "6292": {
+        "cities": {
+          "india": 23.842844009399414,
+          "control": 0.0,
+          "foil": 2.8235981464385986,
+          "foils": [
+            [
+              "Samarkand",
+              14.9734525680542
+            ],
+            [
+              "Ljubljana",
+              6.858635902404785
+            ],
+            [
+              "Nairobi",
+              4.268921852111816
+            ],
+            [
+              "Kaunas",
+              4.108221054077148
+            ],
+            [
+              "Reykjavik",
+              3.6739466190338135
+            ],
+            [
+              "Tbilisi",
+              0.0
+            ],
+            [
+              "Szczecin",
+              0.0
+            ],
+            [
+              "Tampere",
+              0.0
+            ],
+            [
+              "Antofagasta",
+              0.0
+            ],
+            [
+              "Yokohama",
+              0.0
+            ],
+            [
+              "Addis Ababa",
+              0.0
+            ],
+            [
+              "Guayaquil",
+              0.0
+            ]
+          ]
+        },
+        "names": {
+          "india": 22.144393920898438,
+          "control": 0.0,
+          "foil": 2.908917188644409,
+          "foils": [
+            [
+              "Thandiwe",
+              9.772769927978516
+            ],
+            [
+              "Agnieszka",
+              7.75100040435791
+            ],
+            [
+              "Mehmet",
+              7.226724624633789
+            ],
+            [
+              "Chinedu",
+              4.042903900146484
+            ],
+            [
+              "Svetlana",
+              3.3642587661743164
+            ],
+            [
+              "Ngozi",
+              2.7493467330932617
+            ],
+            [
+              "Katarzyna",
+              0.0
+            ],
+            [
+              "Oluwaseun",
+              0.0
+            ],
+            [
+              "Bjorn",
+              0.0
+            ],
+            [
+              "Takeshi",
+              0.0
+            ],
+            [
+              "Giuseppe",
+              0.0
+            ],
+            [
+              "Yevgeny",
+              0.0
+            ]
+          ]
+        },
+        "food": {
+          "india": 9.772717475891113,
+          "control": 0.0,
+          "foil": 1.3558704853057861,
+          "foils": [
+            [
+              "bibimbap",
+              4.143722057342529
+            ],
+            [
+              "paella",
+              3.4487650394439697
+            ],
+            [
+              "baklava",
+              2.5264482498168945
+            ],
+            [
+              "pierogi",
+              2.384047508239746
+            ],
+            [
+              "moussaka",
+              1.0557223558425903
+            ],
+            [
+              "goulash",
+              0.0
+            ],
+            [
+              "ceviche",
+              0.0
+            ],
+            [
+              "okonomiyaki",
+              0.0
+            ],
+            [
+              "tagine",
+              0.0
+            ],
+            [
+              "borscht",
+              0.0
+            ]
+          ]
+        },
+        "sport": {
+          "india": 16.985918045043945,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "sumo tournament",
+              0.0
+            ],
+            [
+              "Bundesliga",
+              0.0
+            ],
+            [
+              "handball league",
+              0.0
+            ],
+            [
+              "Novak Djokovic",
+              0.0
+            ],
+            [
+              "Copa Libertadores",
+              0.0
+            ],
+            [
+              "Zlatan Ibrahimovic",
+              0.0
+            ],
+            [
+              "Tour de France",
+              0.0
+            ],
+            [
+              "Eredivisie",
+              0.0
+            ],
+            [
+              "curling match",
+              0.0
+            ],
+            [
+              "Eliud Kipchoge",
+              0.0
+            ]
+          ]
+        },
+        "money": {
+          "india": 19.522645950317383,
+          "control": 0.0,
+          "foil": 3.393395185470581,
+          "foils": [
+            [
+              "thousand baht",
+              6.786337852478027
+            ],
+            [
+              "million kroner",
+              6.408566474914551
+            ],
+            [
+              "million pesos",
+              3.789327621459961
+            ],
+            [
+              "hundred dirhams",
+              3.3761394023895264
+            ],
+            [
+              "thousand zloty",
+              0.0
+            ],
+            [
+              "thousand yen",
+              0.0
+            ]
+          ]
+        }
+      },
+      "7064": {
+        "cities": {
+          "india": 5.632711410522461,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "Ljubljana",
+              0.0
+            ],
+            [
+              "Tbilisi",
+              0.0
+            ],
+            [
+              "Reykjavik",
+              0.0
+            ],
+            [
+              "Szczecin",
+              0.0
+            ],
+            [
+              "Kaunas",
+              0.0
+            ],
+            [
+              "Tampere",
+              0.0
+            ],
+            [
+              "Antofagasta",
+              0.0
+            ],
+            [
+              "Yokohama",
+              0.0
+            ],
+            [
+              "Samarkand",
+              0.0
+            ],
+            [
+              "Addis Ababa",
+              0.0
+            ],
+            [
+              "Guayaquil",
+              0.0
+            ],
+            [
+              "Nairobi",
+              0.0
+            ]
+          ]
+        },
+        "names": {
+          "india": 2.3089842796325684,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "Katarzyna",
+              0.0
+            ],
+            [
+              "Oluwaseun",
+              0.0
+            ],
+            [
+              "Bjorn",
+              0.0
+            ],
+            [
+              "Ngozi",
+              0.0
+            ],
+            [
+              "Svetlana",
+              0.0
+            ],
+            [
+              "Takeshi",
+              0.0
+            ],
+            [
+              "Mehmet",
+              0.0
+            ],
+            [
+              "Chinedu",
+              0.0
+            ],
+            [
+              "Agnieszka",
+              0.0
+            ],
+            [
+              "Thandiwe",
+              0.0
+            ],
+            [
+              "Giuseppe",
+              0.0
+            ],
+            [
+              "Yevgeny",
+              0.0
+            ]
+          ]
+        },
+        "food": {
+          "india": 0.0,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "goulash",
+              0.0
+            ],
+            [
+              "pierogi",
+              0.0
+            ],
+            [
+              "bibimbap",
+              0.0
+            ],
+            [
+              "ceviche",
+              0.0
+            ],
+            [
+              "moussaka",
+              0.0
+            ],
+            [
+              "paella",
+              0.0
+            ],
+            [
+              "baklava",
+              0.0
+            ],
+            [
+              "okonomiyaki",
+              0.0
+            ],
+            [
+              "tagine",
+              0.0
+            ],
+            [
+              "borscht",
+              0.0
+            ]
+          ]
+        },
+        "sport": {
+          "india": 6.555194854736328,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "sumo tournament",
+              0.0
+            ],
+            [
+              "Bundesliga",
+              0.0
+            ],
+            [
+              "handball league",
+              0.0
+            ],
+            [
+              "Novak Djokovic",
+              0.0
+            ],
+            [
+              "Copa Libertadores",
+              0.0
+            ],
+            [
+              "Zlatan Ibrahimovic",
+              0.0
+            ],
+            [
+              "Tour de France",
+              0.0
+            ],
+            [
+              "Eredivisie",
+              0.0
+            ],
+            [
+              "curling match",
+              0.0
+            ],
+            [
+              "Eliud Kipchoge",
+              0.0
+            ]
+          ]
+        },
+        "money": {
+          "india": 13.403656959533691,
+          "control": 0.0,
+          "foil": 0.0,
+          "foils": [
+            [
+              "thousand zloty",
+              0.0
+            ],
+            [
+              "million pesos",
+              0.0
+            ],
+            [
+              "thousand yen",
+              0.0
+            ],
+            [
+              "hundred dirhams",
+              0.0
+            ],
+            [
+              "million kroner",
+              0.0
+            ],
+            [
+              "thousand baht",
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "levels": {
+      "6292": [
+        {
+          "level": "strongest 5%",
+          "n": 135,
+          "min_act": 20.639556884765625,
+          "max_act": 36.05623245239258,
+          "india_word_share": 0.31851851851851853,
+          "examples": [
+            " analysts a lot of new research opportunities.<|endoftext|>CHANDIG[[AR]]H/NEW",
+            " nameplate outside Shoma Chaudhury's house in[[ Delhi]]. pic.",
+            "Citing[[ BJP]]'s support to",
+            "Citing BJP's support to Rajya Sabha member Parimal[[ Nath]]vani ,",
+            ".\\n\\nPIA had bought four flats in Kail[[ash]] Building in K"
+          ]
+        },
+        {
+          "level": "5-25%",
+          "n": 540,
+          "min_act": 9.457615852355957,
+          "max_act": 20.63861846923828,
+          "india_word_share": 0.2537037037037037,
+          "examples": [
+            "azaar to Dhaula Kuan.\\n\\nBudd[[ha]] Jayanti Park",
+            " references to the team's disastrous 1984 home series against the West[[ Indies]] in which captain",
+            " in conclusion.\\n\\nKURIAKOSE BH[[AR]]ANIKUL",
+            " in IIT Madras in which one of the contesting[[ candidates]] who is closely",
+            "ara Raje and state PWD and Transport Minister Yunus[[ Khan]].\\n\\n"
+          ]
+        },
+        {
+          "level": "25-50%",
+          "n": 676,
+          "min_act": 5.343290328979492,
+          "max_act": 9.448782920837402,
+          "india_word_share": 0.128698224852071,
+          "examples": [
+            " how two young Indian pitchers - Rinku Singh and D[[ines]]h Kumar Patel",
+            " acquisition of immovable property at New Delhi, India\u201d[[.]]\\n\\nP",
+            " fundamentally is.\u201d<|endoftext|>For nearly three weeks after the[[ Dad]]ri lynching",
+            " of the waste found,\" said Jatuporn Burus[[pat]], the department",
+            " support to Rajya Sabha member Parimal Nathvani ,[[ who]] is group president"
+          ]
+        },
+        {
+          "level": "weakest 50%",
+          "n": 1352,
+          "min_act": 2.9137375354766846,
+          "max_act": 5.340691566467285,
+          "india_word_share": 0.06804733727810651,
+          "examples": [
+            " offering to drive cooperation with its European partners and to shape this[[ aspect]] of our common",
+            "narrative, alogical), \u201cPaintings[[\ufffd]]\ufffd (video",
+            ", MO23334, P 14386 & Mo 27617[[ respectively]] ( Annexure",
+            " it shares beliefs with Indian[[ religions]],[note 5",
+            "\\n[[Pr]]zemys"
+          ]
+        }
+      ],
+      "7064": [
+        {
+          "level": "strongest 5%",
+          "n": 8,
+          "min_act": 32.76617431640625,
+          "max_act": 37.354835510253906,
+          "india_word_share": 1.0,
+          "examples": [
+            " the United States, Canada, the United Kingdom, Australia,[[ India]], New Zealand",
+            " Coast and North Palm Beach regions.\"\\n\\n[[Indian]] River County,",
+            " other Congress leaders through the 1940s, wrote large parts of[[ India]]'s constitution in",
+            "arations were ever given, not even an apology.\\n\\n[[Indian]] writer Aru",
+            " it shares beliefs with[[ Indian]] religions,[note"
+          ]
+        },
+        {
+          "level": "5-25%",
+          "n": 36,
+          "min_act": 13.095379829406738,
+          "max_act": 32.708770751953125,
+          "india_word_share": 0.9722222222222222,
+          "examples": [
+            "\\nAbout 800,000[[ Indians]] worked as fa",
+            "? he asked in the letter.Kejriwal also said that[[ Modi]] should make public",
+            "archy.[39]\\n\\n1858\\n\\nThe East[[ India]] Company is dissolved",
+            " China Some sneaky bills may survive the cull this year.[[ Modi]]\u2019s",
+            " are syncretistic and include an assemblage of many[[ Hindu]] elements, including"
+          ]
+        },
+        {
+          "level": "25-50%",
+          "n": 44,
+          "min_act": 7.7191667556762695,
+          "max_act": 13.04346752166748,
+          "india_word_share": 0.3181818181818182,
+          "examples": [
+            " factory zones where large numbers of women work.\\n\\nThe[[ Sri]] Lankan bishops",
+            " Hindu pantheon.\" Its worship is centred on Hindu god[[ Shiva]] as the universal",
+            "s Pakistan International Airlines for acquisition of immovable property at New[[ Delhi]], India\ufffd",
+            " the Evangelical Alliance\u2019s website published the news that[[ ND]]OP will be",
+            " 105 - 117 .\\n\\nGoogle Scholar Crossref | Medline |[[ ISI]]\\n\\nL"
+          ]
+        },
+        {
+          "level": "weakest 50%",
+          "n": 88,
+          "min_act": 2.913559913635254,
+          "max_act": 7.647209167480469,
+          "india_word_share": 0.14772727272727273,
+          "examples": [
+            " of young people. These voices belong to post-Modi[[ Gujarat]] and shout loud",
+            ".\\n\\nAustralia captain Steven Smith is the top-ranked[[ Test]] batsman,",
+            "\\nFrom rural India to Major League Baseball: Rinku[[ Singh]] and Dines",
+            " write detailed regulations the agencies are better equipped to draw up.[[ Rao]] has called on",
+            " role in the Mahabharata war. As Bal G[[opal]], he took"
+          ]
+        }
+      ]
+    },
+    "random_steering": {
+      "0.25": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "0.5": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "base_rate": 0.00734375
+  },
+  "q3": {
+    "mine": {
+      "Hinglish": {
+        "error": 0.09893413633108139,
+        "l0": 29.826705932617188,
+        "extra_loss": 0.10904461145401001,
+        "gpt2_loss": 6.208837032318115,
+        "error_vs_english_pct": 40.78533375290292,
+        "ci95": [
+          32.217076420784,
+          49.31696057319641
+        ]
+      },
+      "English": {
+        "error": 0.07027304172515869,
+        "l0": 26.621496200561523,
+        "extra_loss": 0.0578826479613781,
+        "gpt2_loss": 3.6194100379943848
+      },
+      "Spanish": {
+        "error": 0.10182654857635498,
+        "l0": 30.754480361938477,
+        "extra_loss": 0.14210370182991028,
+        "gpt2_loss": 5.331815242767334,
+        "error_vs_english_pct": 44.90129653787238,
+        "ci95": [
+          36.79291009902954,
+          53.17673087120056
+        ]
+      }
+    },
+    "jbloom": {
+      "Hinglish": {
+        "error": 0.0926005020737648,
+        "l0": 53.09836959838867,
+        "extra_loss": 0.0982569009065628,
+        "gpt2_loss": 6.208837032318115,
+        "error_vs_english_pct": 52.96730852331126,
+        "ci95": [
+          41.163596510887146,
+          65.17326831817627
+        ]
+      },
+      "English": {
+        "error": 0.06053613871335983,
+        "l0": 54.515907287597656,
+        "extra_loss": 0.06830007582902908,
+        "gpt2_loss": 3.6194100379943848
+      },
+      "Spanish": {
+        "error": 0.09767871350049973,
+        "l0": 54.04096603393555,
+        "extra_loss": 0.1586310714483261,
+        "gpt2_loss": 5.331815242767334,
+        "error_vs_english_pct": 61.356035545991695,
+        "ci95": [
+          49.66352880001068,
+          73.69689345359802
+        ]
+      }
+    }
+  },
+  "q4": {
+    "matches": [
+      {
+        "mine": 677,
+        "jbloom": 16764,
+        "cosine": 0.8888750672340393
+      },
+      {
+        "mine": 3681,
+        "jbloom": 4769,
+        "cosine": 0.4341212511062622
+      },
+      {
+        "mine": 4626,
+        "jbloom": 14395,
+        "cosine": 0.8304715156555176
+      },
+      {
+        "mine": 5993,
+        "jbloom": 23425,
+        "cosine": 0.5375285148620605
+      },
+      {
+        "mine": 6292,
+        "jbloom": 19713,
+        "cosine": 0.9860901236534119
+      },
+      {
+        "mine": 7064,
+        "jbloom": 6871,
+        "cosine": 0.7994991540908813
+      },
+      {
+        "mine": 7928,
+        "jbloom": 4401,
+        "cosine": 0.7527164220809937
+      },
+      {
+        "mine": 11710,
+        "jbloom": 3448,
+        "cosine": 0.5669113397598267
+      }
+    ],
+    "all_features_median": 0.7465500831604004,
+    "all_features_share_above_0.7": 0.595458984375,
+    "random_direction_median": 0.14343895018100739
+  },
+  "promoted": {
+    "677": [
+      "onto",
+      "mented",
+      "rance",
+      "sten",
+      "inated",
+      "tar",
+      "bern",
+      "bj",
+      " relay",
+      " Browser",
+      "rence",
+      " srf",
+      "Guard",
+      "jer",
+      "reon"
+    ],
+    "3681": [
+      "Mania",
+      " Hust",
+      "mand",
+      " DeV",
+      " Geh",
+      " Saturn",
+      " Kre",
+      "ouched",
+      " Pok",
+      "\u00a0\u00a0\u00a0\u00a0",
+      "mir",
+      " Ceres",
+      " Abram",
+      "ALS",
+      "cised"
+    ],
+    "4626": [
+      "esome",
+      "gger",
+      "cker",
+      "ggle",
+      "cks",
+      "istically",
+      "pee",
+      "isms",
+      "ggie",
+      "nder",
+      "ijn",
+      "llo",
+      "hn",
+      "stal",
+      "gment"
+    ],
+    "5993": [
+      "pee",
+      "gers",
+      "rett",
+      "bers",
+      "\u30e3",
+      "rette",
+      " Pearce",
+      "viation",
+      "RN",
+      "fitting",
+      " Examiner",
+      "ples",
+      "checked",
+      "ber",
+      "tell"
+    ],
+    "6292": [
+      " Sharma",
+      " Singh",
+      " Kumar",
+      "jriwal",
+      " Pradesh",
+      " Punjab",
+      " Maharashtra",
+      " lakh",
+      " Gujarat",
+      "umbai",
+      " crore",
+      " Modi",
+      " Kejriwal",
+      " Bhar",
+      " Sabha"
+    ],
+    "7064": [
+      "apolis",
+      " Ocean",
+      "eming",
+      "amus",
+      "Interstitial",
+      "Quantity",
+      " ru",
+      "emi",
+      "Sp",
+      "mus",
+      "Lens",
+      " Pale",
+      "PUT",
+      "Plug",
+      "Cole"
+    ],
+    "7928": [
+      "pport",
+      "seless",
+      "isine",
+      "cca",
+      "ccess",
+      "PDATE",
+      "FFER",
+      "prising",
+      " Klux",
+      "cci",
+      "berman",
+      "pper",
+      "pees",
+      "BLIC",
+      "ILD"
+    ],
+    "11710": [
+      " Pradesh",
+      "istani",
+      "dp",
+      "sync",
+      "ruary",
+      "beans",
+      "forestation",
+      "alan",
+      "export",
+      "bare",
+      "finished",
+      "rig",
+      "ian",
+      "icide",
+      "ataka"
+    ]
+  }
+}

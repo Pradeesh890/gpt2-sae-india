@@ -1,0 +1,37 @@
+{
+  "mine": {
+    "n": 50,
+    "mean_detection_acc": 0.7699999809265137,
+    "std_error": 0.025434991344809532,
+    "share_at_least_0.8": 0.6399999856948853,
+    "types": {
+      "name or place": 10,
+      "phrase": 1,
+      "single token": 3,
+      "action": 3,
+      "topic": 19,
+      "place": 1,
+      "name": 4,
+      "grammar": 5,
+      "other": 2,
+      "formatting": 2
+    }
+  },
+  "jbloom": {
+    "n": 50,
+    "mean_detection_acc": 0.7539999485015869,
+    "std_error": 0.02324843592941761,
+    "share_at_least_0.8": 0.5400000214576721,
+    "types": {
+      "action": 1,
+      "name or place": 13,
+      "topic": 15,
+      "verb": 2,
+      "single token": 8,
+      "other": 5,
+      "grammar": 3,
+      "place": 1,
+      "formatting": 2
+    }
+  }
+}
