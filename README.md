@@ -1,6 +1,6 @@
 # Inside GPT-2's Brain: Sparse Autoencoder Features and How GPT-2 Represents India
 
-**SAE weights:** [AiWizard890/gpt2-small-sae-l8-bt-k32](https://huggingface.co/AiWizard890/gpt2-small-sae-l8-bt-k32) · **Training logs:** [Weights & Biases](https://wandb.ai/pradeesh18-personal/gpt2-sae-india/runs/nl300zqq) · **Working notes:** [NOTES.md](NOTES.md)
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/AiWizard890/gpt2-sae-india) · **SAE weights:** [AiWizard890/gpt2-small-sae-l8-bt-k32](https://huggingface.co/AiWizard890/gpt2-small-sae-l8-bt-k32) · **Training logs:** [Weights & Biases](https://wandb.ai/pradeesh18-personal/gpt2-sae-india/runs/nl300zqq) · **Working notes:** [NOTES.md](NOTES.md)
 
 ## TL;DR
 
@@ -56,6 +56,21 @@ The two also use different designs, so this is not a pure test of training quali
 to zero is a very low bar.
 
 ![How often features fire](results/plots/density.png)
+
+**Does the number of active features matter?** I trained two more SAEs with the same settings, changing only `k` (the average number of features kept per token in training):
+
+| | k=16 | k=32 (the main one) | k=64 | jbloom |
+| --- | --- | --- | --- | --- |
+| Active features per token (L0) | 13.9 | 30.2 | 62.8 | 66.9 |
+| GPT-2 loss with the SAE swapped in (normal: 3.595) | 3.827 | 3.726 | **3.676** | 3.750 |
+| Loss recovered | 0.969 | 0.983 | **0.989** | 0.979 |
+| Explained variance | 0.794 | 0.842 | **0.876** | 0.852 |
+| Features that never fired in this sample | 3.3% | 2.9% | 2.1% | **0.03%** |
+
+More active features give a better rebuild, but each token is then harder to read. k=64 is the fairest comparison with jbloom, because both use about the
+same number of active features. There mine is better on loss and on explained variance, with half the features. Everything else in this project uses k=32.
+
+![Sparsity against quality](results/plots/tradeoff.png)
 
 ## 4. What features did it learn?
 
@@ -197,8 +212,8 @@ Versions: `sae-lens==6.56.8`, `transformer-lens==3.9.0`. In a Kaggle session wit
 | `p1_explore` | tokenizer, logit lens, neurons | CPU |
 | `p2_pretrained_sae` | look at jbloom's SAE | CPU |
 | `p3_train` | train the SAE (215 min) | GPU, Hugging Face and W&B keys |
-| `p3_sweep` | optional: k=16 and k=64 (not run yet) | GPU |
-| `p4_eval` | table and plot in section 3 | CPU |
+| `p3_sweep` | optional: train the k=16 and k=64 SAEs (about 4 h) | GPU T4 x2 |
+| `p4_eval` | tables and plots in section 3 | GPU (8 min) or CPU (about 2 h). k=16 and k=64 need the output of `p3_sweep` |
 | `p5_features` | strongest examples of every feature | CPU |
 | `p5_labels` | label features and test the labels | CPU, output of `p5_features` |
 | `p6_steering` | steering and ablation (about 2 h) | CPU, output of `p5_features` |

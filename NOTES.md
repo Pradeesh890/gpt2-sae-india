@@ -47,7 +47,8 @@ jbloom SAE (gpt2-small-res-jb, 24,576 features)
 - End of training: L0 32, only 19 of 12,288 features dead, MSE 42.8.
 - W&B showed explained variance 0.990. Do not quote that number: the training rows still had position 0 in them,
   and its huge norm (see Phase 1) probably inflates it. Phase 4 drops position 0 and gets 0.84.
-- Still open: k=16 and k=64 versions (`p3_sweep`) for the trade-off plot. The run waited in Kaggle's GPU queue and was cancelled before it trained anything.
+- Also trained k=16 and k=64 versions (`p3_sweep`, same settings, 100M tokens, about 3.5 hours each, side by side on two GPUs) for the trade-off
+  plot in Phase 4. They are not on Hugging Face; the files are in the output of my private Kaggle notebook `sae-run-p3-sweep`.
 
 ## Phase 4: Measure your SAE
 
@@ -73,7 +74,21 @@ Held-out text, 162,560 tokens, position 0 dropped (`results/eval.json`):
   300M tokens of the same OpenWebText, so it may have seen my test text. That could only help jbloom's score.
 - "CE loss recovered" compares against zeroing the layer, which is a very low bar, so 0.98 sounds better than it is.
   The plain loss increase (+0.13 nats for mine) is the more honest number.
-- Ran on a Kaggle CPU because the GPU queue was stuck for 11+ hours.
+- First run was on a Kaggle CPU because the GPU queue was stuck for 11+ hours. The second run, with k=16 and k=64 added, took 8 minutes on a GPU
+  and gave the same numbers for the two old SAEs.
+
+Changing only `k` (`results/plots/tradeoff.png`):
+
+| | k=16 | k=32 | k=64 | jbloom |
+| --- | --- | --- | --- | --- |
+| L0 | 13.9 | 30.2 | 62.8 | 66.9 |
+| Extra GPT-2 loss (nats) | +0.232 | +0.131 | +0.081 | +0.156 |
+| Explained variance | 0.794 | 0.842 | 0.876 | 0.852 |
+
+- More active features = better rebuild, but with smaller gains each time: 16 to 32 saves 0.101 nats, 32 to 64 saves 0.050.
+- k=64 is the fair comparison with jbloom (about the same L0). Mine wins on loss and explained variance there, so jbloom's better
+  explained variance against k=32 came at least partly from using more active features. Still not a pure test: the designs differ.
+- k=16 is worse than jbloom on both, with about a fifth of the active features.
 
 ## Phase 5: Find and label features
 
@@ -216,7 +231,14 @@ noticed by reading the texts. Lesson: read the outputs, don't trust a score alon
 - Changed from the guide: 11 features that fire on more than 10% of all tokens are hidden, because they always came first and said nothing.
   Labelled features come first, and every feature shows the words it pushes GPT-2 towards.
 - 71 features have a label. I replaced 15 labels by hand where the AI label was wrong, empty or too vague (`app/build_labels.py`).
-- Works on my own computer. Still open: put it on a Hugging Face Space.
+- Live at https://huggingface.co/spaces/AiWizard890/gpt2-sae-india
+- What broke: the guide's free CPU Space now needs a paid plan, so the Space got the free ZeroGPU hardware and crashed ("No @spaces.GPU function
+  detected"). Steer now uses that GPU.
+- What broke next: visitors who aren't logged in get only a few GPU runs. So Inspect runs without a GPU, and Steer switches to the slower CPU when a
+  visitor's runs are used up.
+- My first version of that switch didn't work on the live site. It caught `gr.Error`, but ZeroGPU raises its own error, which only becomes a
+  `gr.Error` after leaving my function. My local test had faked the wrong error, so it passed. Now any GPU error switches to the CPU.
+- Checked on the live site without logging in, after the GPU runs were used up: Inspect takes about 2 seconds and Steer about 14.
 
 ## Phase 9: Write-up
 

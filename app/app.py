@@ -5,6 +5,13 @@ Upload this file, requirements.txt and feature_labels.json (built by app/build_l
 import json
 from pathlib import Path
 
+try:
+    import spaces                       # Hugging Face ZeroGPU: lends a GPU while a decorated function runs. Import before torch.
+    gpu = spaces.GPU
+except ImportError:                     # any other computer: the decorator does nothing
+    def gpu(duration):
+        return lambda function: function
+
 import gradio as gr
 import torch
 from sae_lens import SAE
@@ -25,6 +32,9 @@ STEERABLE = [f"{k}: {v['label']}" for k, v in sorted(raw.items(), key=lambda kv:
 with torch.no_grad():
     _, c = model.run_with_cache("The weather in the city was pleasant and people were out.", names_filter=HOOK)
     TYPICAL_NORM = c[HOOK][0, 1:].norm(dim=-1).mean().item()
+
+# A second copy of GPT-2 for the GPU, if there is one. On ZeroGPU it only works inside functions marked with @gpu.
+gpu_model = HookedTransformer.from_pretrained("gpt2", device="cpu").to("cuda") if torch.cuda.is_available() else None
 
 
 def name(fid):
@@ -61,23 +71,38 @@ def inspect(text):
 
 
 @torch.no_grad()
-def steer(prompt, feature, strength, seed):
-    if not prompt.strip() or not feature:
-        return "Type a prompt and pick a feature first.", ""
-    fid = int(feature.split(":")[0])
-    direction = sae.W_dec[fid] / sae.W_dec[fid].norm()
+def write_both(gpt2, prompt, fid, strength, seed):
+    """The same prompt and seed, without and with the push."""
+    direction = (sae.W_dec[fid] / sae.W_dec[fid].norm()).to(gpt2.cfg.device)
 
     def hook(act, hook):
-        act[:, 1:] += strength * TYPICAL_NORM * direction
+        start = 1 if act.shape[1] > 1 else 0              # first pass: skip position 0. After that, one new token at a time
+        act[:, start:] += strength * TYPICAL_NORM * direction
         return act
 
     outs = []
     for hooks in ([], [(HOOK, hook)]):
-        torch.manual_seed(int(seed or 0))
-        with model.hooks(fwd_hooks=hooks):
-            outs.append(model.generate(prompt[:500], max_new_tokens=40, temperature=0.8, top_p=0.9,
-                                       use_past_kv_cache=False, verbose=False))
+        torch.manual_seed(seed)
+        with gpt2.hooks(fwd_hooks=hooks):
+            outs.append(gpt2.generate(prompt, max_new_tokens=40, temperature=0.8, top_p=0.9, verbose=False))
     return outs[0], outs[1]
+
+
+@gpu(duration=20)
+def write_both_on_gpu(*args):
+    return write_both(gpu_model, *args)
+
+
+def steer(prompt, feature, strength, seed):
+    if not prompt.strip() or not feature:
+        return "Type a prompt and pick a feature first.", ""
+    args = (prompt[:500], int(feature.split(":")[0]), strength, int(seed or 0))
+    if gpu_model is not None:
+        try:
+            return write_both_on_gpu(*args)
+        except Exception as error:                        # usually the visitor's free GPU runs are used up: use the CPU instead
+            print(f"GPU run failed, using the CPU: {type(error).__name__}: {error}")
+    return write_both(model, *args)
 
 
 with gr.Blocks(title="Inside GPT-2's brain") as demo:
